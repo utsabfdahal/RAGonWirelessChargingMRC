@@ -1,0 +1,36 @@
+# ============================================================
+# MRC-RAG: Dependencies
+# ============================================================
+
+# PDF parsing
+PyMuPDF>=1.24.0
+
+# Embeddings and reranking
+sentence-transformers>=3.0.0
+torch>=2.0.0
+
+# Vector store
+faiss-cpu>=1.8.0
+
+# LLM clients
+openai>=1.0.0
+requests>=2.31.0
+
+# Config
+PyYAML>=6.0
+
+# Data handling
+numpy>=1.24.0
+
+# Web UI (optional)
+streamlit>=1.30.0
+
+# API (optional)
+fastapi>=0.110.0
+uvicorn>=0.27.0
+
+# Testing
+pytest>=8.0.0
+
+# Utilities
+tqdm>=4.66.0
